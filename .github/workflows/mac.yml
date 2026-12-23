@@ -1,7 +1,7 @@
 name: Build Mac app (Boomz)
 
 # Each push that changes mac/ builds the Mac app and publishes Release mac-v<VERSION>
-# with BoomzAim-mac.zip. If the build fails, the log goes to Release "mac-buildlog".
+# with BoomzAim-mac.zip (universal: Apple silicon + Intel).
 
 on:
   push:
