@@ -27,7 +27,8 @@ final class Frame {
     let px: [UInt8]
     let cg: CGImage
     init?(_ img: CGImage) {
-        w = img.width; h = img.height; cg = img
+        let w = img.width, h = img.height
+        self.w = w; self.h = h; cg = img
         var buf = [UInt8](repeating: 0, count: w * h * 4)
         let ok: Bool = buf.withUnsafeMutableBytes { raw -> Bool in
             guard let ctx = CGContext(data: raw.baseAddress, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w * 4,
